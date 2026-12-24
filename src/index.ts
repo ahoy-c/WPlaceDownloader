@@ -6,7 +6,7 @@ import './lib/pollyfil';
 const wPlace = new WPlace(true);
 
 const start = {
-    col: 1216,
+    col: 1215,
     row: 732
 } satisfies Chunk;
 
