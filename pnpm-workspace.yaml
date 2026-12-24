@@ -1,4 +1,4 @@
-onlyBuiltDependencies:
-    - es5-ext
-    - esbuild
-    - sharp
+allowBuilds:
+    es5-ext: true
+    esbuild: true
+    sharp: true
